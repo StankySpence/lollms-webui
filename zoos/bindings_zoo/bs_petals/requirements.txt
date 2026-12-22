@@ -1,5 +1,5 @@
 tokenizers==0.14
-accelerate==0.25.*
+accelerate==1.16.*
 colorama
 datasets
 einops
@@ -19,7 +19,7 @@ safetensors==0.4.1
 scipy
 sentencepiece
 tensorboard
-transformers==4.36.*
+transformers==5.27.*
 tqdm
 wandb
 
